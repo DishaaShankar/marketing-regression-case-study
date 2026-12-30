@@ -24,7 +24,7 @@ An end-to-end regression case study analyzing the relationship between advertisi
 ## Project Structure
 
 ```text
-Marketing Spend vs Revenue Analysis/
+marketing-regression-case-study/
 │
 ├── Dataset/
 │   └── Advertising.csv
